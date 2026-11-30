@@ -4,6 +4,23 @@
 
 No additional changes documented.
 
+## [1.3.1] - 2026-11-30
+
+Windows companion update.
+
+### Fixed
+
+- A phone unlock now signs you in at the Windows sign-in screen after a restart or a
+  full shutdown, when nobody is signed in yet. It signs in the account saved in xHydra
+  Unlock. 1.3.0 and earlier refused it ("Not accepted") until the PIN or password was
+  typed once. It also works at the "switch user" screen.
+
+Unlocking a locked PC is unchanged, and a request is still refused while someone is
+using the PC. Every sign-in still needs a fresh one-time approval from a paired phone
+with Face ID, fingerprint or the phone's screen lock, on a trusted network; Windows
+checks the password itself. This Windows release does not include Android or iOS
+changes.
+
 ## [1.3.0] - 2026-11-15
 
 Windows companion update.
