@@ -11,15 +11,15 @@ Each published Windows release provides:
 - a SHA-256 checksum file; and
 - the matching SHA-256 value in the release documentation.
 
-The current public Windows release is **1.3.1**:
+The current public Windows release is **2.0.0**:
 
-- `xHydraUnlock-1.3.1.msi`
-- `xHydraUnlock-1.3.1.sha256.txt`
+- `xHydraUnlock-2.0.0.msi`
+- `xHydraUnlock-2.0.0.sha256.txt`
 
 Published SHA-256:
 
 ```text
-19BEE401DB3B607ABA19DAE9F38A3DAE1712CFD628BBDBADD91BD2677289FD66  xHydraUnlock-1.3.1.msi
+56D9EE661A5520537A3FD69226F08920D267FBCF6A21927F06D833F08FDCB5E1  xHydraUnlock-2.0.0.msi
 ```
 
 The MSI is already a complete Windows installer package and is therefore not wrapped
