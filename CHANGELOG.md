@@ -4,6 +4,43 @@
 
 No additional changes documented.
 
+## [2.0.0] - 2026-12-07
+
+Windows companion update, released with xHydra Unlock 2.0.0 for iPhone and Android.
+
+### Added
+
+- **Apps and routines.** The new **Automation** page lists the apps, games, documents
+  and websites your phones may start on this PC, and routines built from apps and waits
+  (or from the **Gaming Mode** and **Work Mode** templates). A routine can wake the PC
+  and unlock it first, also at the sign-in screen after a restart or a full shutdown.
+  Remote automation stays off until you turn it on. Apps open as you, in your normal
+  session, never as administrator. Every run is approved on the phone (Face ID,
+  fingerprint or screen lock) and checked by the PC. Routines need a Premium or
+  Business plan in the phone app.
+- **Phones** page: permissions per phone for PC controls, apps and routines; replacing
+  a phone can carry its permissions over.
+- **What's new** after an update, **How it works** in Settings, and optional signed
+  **announcements** from xhydra.fr (checked once a day, nothing about you or this PC is
+  sent; a switch in Settings turns them off).
+
+### Changed
+
+- **Phone security update.** The saved Windows password is now also protected by each
+  paired phone's own hardware key (Secure Enclave on iPhone, Android Keystore). It
+  still never leaves the PC. Unlock or use a PC control once from each phone with the
+  2.0 app within 90 days; the Phones page shows each phone's status and the date.
+  Phones that miss it need to pair again.
+- **Activity** explains every request, including routines, and "Too many failed
+  attempts in a row": 10 failures pause a phone for 2 minutes, then longer; any success
+  clears it.
+- New layout across the app.
+
+Older phone apps keep unlocking until the 90-day date; apps, routines and the phone
+security update need xHydra Unlock 2.0.0 for iPhone or Android. Installed 1.x copies
+offer this update from **Settings › Software update**, and keep their pairings,
+settings and saved sign-in.
+
 ## [1.3.1] - 2026-11-30
 
 Windows companion update.
