@@ -2,7 +2,7 @@
 
 ## Supported versions
 
-The current public Windows release is **xHydra Unlock 1.2.0**.
+The current public Windows release is **xHydra Unlock 2.0.1**.
 
 Security fixes are expected to target the current release line. If you are running an
 older Windows companion, reproduce the issue on the latest public version when it is
@@ -14,10 +14,11 @@ Please do **not** post a security issue publicly when doing so could expose an a
 vulnerability, working exploit, sensitive data, or information that could put users at
 risk.
 
-A dedicated official security contact is being configured. Until it is published, use
-the [official xHydra website](https://xhydra.fr) to find current official contact
-information. Do not send vulnerability details to an email address or social account
-that is not confirmed through an official xHydra channel.
+Report vulnerabilities privately to [security@xhydra.fr](mailto:security@xhydra.fr). Do
+not use public GitHub issues for vulnerability details. First send the affected version
+and a brief impact summary; request a suitable private channel before sending
+confidential reproductions. Never include Windows passwords, private keys, pairing
+secrets, purchase tokens or personal data.
 
 When reporting an issue privately, include only what is needed to reproduce and assess
 it:
@@ -55,16 +56,16 @@ responsible vulnerability reporting if you find a way to bypass them.
 Official Windows release artifacts and SHA-256 checksums are published through this
 repository's [GitHub Releases](https://github.com/TahaHydra/XHydra-unlock-release/releases).
 
-For **xHydra Unlock 1.2.0**:
+For **xHydra Unlock 2.0.1**:
 
 ```text
-58AE30E6FE170ABB1B5C2F23D91CC255FEE2EF090D231B9AB78A7B0C4B6D8901  xHydraUnlock-1.2.0.msi
+A2A688B22DA18FF089E27EC7E5197ACD20AA57155D7D6C0AFF477D7FE3FE1ABC  xHydraUnlock-2.0.1.msi
 ```
 
 Verify a downloaded installer with:
 
 ```powershell
-Get-FileHash .\xHydraUnlock-1.2.0.msi -Algorithm SHA256
+Get-FileHash .\xHydraUnlock-2.0.1.msi -Algorithm SHA256
 ```
 
 ### Authenticode status
@@ -75,7 +76,7 @@ Certum (Asseco Data Systems S.A.), with an RFC 3161 timestamp. You can check it 
 MSI's **Properties › Digital Signatures**, or with:
 
 ```powershell
-Get-AuthenticodeSignature .\xHydraUnlock-1.2.0.msi
+Get-AuthenticodeSignature .\xHydraUnlock-2.0.1.msi
 ```
 
 The status must be **Valid** and the signer `CN=Taha Laachari`. Because the certificate
