@@ -4,6 +4,38 @@
 
 No additional changes documented.
 
+## [2.0.1] - 2026-12-15
+
+Windows companion fix release. The iPhone and Android apps stay at 2.0.0 and need no
+update.
+
+### Added
+
+- Windows tells you once when a new version is available. Click the notification to open
+  the update. Nothing is downloaded or installed until you choose to.
+- Help for PCs that only use Windows Hello: the password window shows how to set up the
+  Microsoft account password if it was never used on this PC. PIN, fingerprint and facial
+  recognition keep working as usual.
+
+### Fixed
+
+- The icon next to the clock was almost invisible on a light taskbar. It is now dark on a
+  light taskbar and white on a dark one.
+- When Windows refuses a password, the real reason is shown, for example that the account
+  is locked or disabled, or that the password has expired.
+- After renaming the PC, another phone can be paired again. Phones already paired keep
+  working.
+- A pairing code disappears from the screen once a phone has used it.
+- Changing the PC's date or time no longer affects a pairing code: it is valid for five
+  minutes.
+- xHydra Unlock starts on a new installation when the PC's name contains accents or
+  letters from another alphabet.
+- **Activity** no longer calls a pairing request that couldn't be verified an expired
+  code, and the update window no longer says the installer is unsigned.
+
+On PCs with an ARM processor (such as Snapdragon), Home now says that phone unlock may
+not work: it isn't built for or tested on ARM yet.
+
 ## [2.0.0] - 2026-12-07
 
 Windows companion update, released with xHydra Unlock 2.0.0 for iPhone and Android.

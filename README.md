@@ -12,23 +12,23 @@ private product source.
 
 ## Current release
 
-**Windows companion: xHydra Unlock 2.0.0**
+**Windows companion: xHydra Unlock 2.0.1**
 
-- [Download xHydra Unlock 2.0.0 for Windows](https://github.com/TahaHydra/XHydra-unlock-release/releases/download/v2.0.0/xHydraUnlock-2.0.0.msi)
-- [Read the 2.0.0 release notes](https://github.com/TahaHydra/XHydra-unlock-release/releases/tag/v2.0.0)
-- [Download the SHA-256 checksum](https://github.com/TahaHydra/XHydra-unlock-release/releases/download/v2.0.0/xHydraUnlock-2.0.0.sha256.txt)
+- [Download xHydra Unlock 2.0.1 for Windows](https://github.com/TahaHydra/XHydra-unlock-release/releases/download/v2.0.1/xHydraUnlock-2.0.1.msi)
+- [Read the 2.0.1 release notes](https://github.com/TahaHydra/XHydra-unlock-release/releases/tag/v2.0.1)
+- [Download the SHA-256 checksum](https://github.com/TahaHydra/XHydra-unlock-release/releases/download/v2.0.1/xHydraUnlock-2.0.1.sha256.txt)
 
 Published SHA-256:
 
 ```text
-56D9EE661A5520537A3FD69226F08920D267FBCF6A21927F06D833F08FDCB5E1  xHydraUnlock-2.0.0.msi
+A2A688B22DA18FF089E27EC7E5197ACD20AA57155D7D6C0AFF477D7FE3FE1ABC  xHydraUnlock-2.0.1.msi
 ```
 
 Verify a downloaded copy in PowerShell:
 
 ```powershell
-Get-FileHash .\xHydraUnlock-2.0.0.msi -Algorithm SHA256
-Get-AuthenticodeSignature .\xHydraUnlock-2.0.0.msi
+Get-FileHash .\xHydraUnlock-2.0.1.msi -Algorithm SHA256
+Get-AuthenticodeSignature .\xHydraUnlock-2.0.1.msi
 ```
 
 The MSI is the complete Windows installer and is distributed directly rather than
@@ -40,7 +40,7 @@ wrapped in an additional ZIP archive.
 > show a warning until it has built reputation. Download xHydra Unlock only from the
 > official xHydra website or this GitHub release.
 
-Installed 1.1.x, 1.2.x and 1.3.x copies offer this update from **Settings › Software update**.
+Installed 1.1.x, 1.2.x, 1.3.x and 2.0.0 copies offer this update from **Settings › Software update**.
 Pairings, settings and the saved sign-in are kept.
 
 ## About xHydra Unlock
@@ -57,6 +57,11 @@ Version 1.1.0 introduced:
 - OS device-authentication fallback when biometrics are unavailable;
 - opt-in access over a private VPN; and
 - reliability and security hardening across the Windows and mobile components.
+
+Windows 2.0.1 is a fix release: Windows **tells you when an update is available**, there is
+help for PCs that only use **Windows Hello**, the icon next to the clock is visible on a
+light taskbar, a refused password shows the real reason, and you can pair another phone
+after renaming the PC. Phones stay paired, and the phone apps need no update.
 
 Windows 2.0.0 adds **apps and routines**: on the new **Automation** page, choose the
 apps, games, documents and websites your phones may start on this PC, and build routines
@@ -142,10 +147,10 @@ Older releases remain available from the
 [GitHub Releases page](https://github.com/TahaHydra/XHydra-unlock-release/releases).
 
 The previous Windows release was
-[xHydra Unlock 1.3.1](https://github.com/TahaHydra/XHydra-unlock-release/releases/tag/v1.3.1). Its published MSI has SHA-256:
+[xHydra Unlock 2.0.0](https://github.com/TahaHydra/XHydra-unlock-release/releases/tag/v2.0.0). Its published MSI has SHA-256:
 
 ```text
-19BEE401DB3B607ABA19DAE9F38A3DAE1712CFD628BBDBADD91BD2677289FD66  xHydraUnlock-1.3.1.msi
+56D9EE661A5520537A3FD69226F08920D267FBCF6A21927F06D833F08FDCB5E1  xHydraUnlock-2.0.0.msi
 ```
 
 The last unsigned release was
