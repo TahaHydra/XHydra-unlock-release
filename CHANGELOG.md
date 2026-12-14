@@ -4,7 +4,7 @@
 
 No additional changes documented.
 
-## [2.0.1] - 2026-12-15
+## [2.0.1] - 2026-12-14
 
 Windows companion fix release. The iPhone and Android apps stay at 2.0.0 and need no
 update.
